@@ -1,2 +1,2 @@
-# io.c43-sar.neoweather
+# io.c43_sar.neoweather
 NeoWeather Android App
