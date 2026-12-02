@@ -1,0 +1,6 @@
+{
+  "name": "NeoWeather",
+  "description": "Low-light dark weather and astronomy dashboard with 30-minute location sync, hourly Room forecast caching, sunrise/sunset/moonrise/moonset tracking, per-unit settings, and transparent animated IBM Plex Sans home screen widgets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
